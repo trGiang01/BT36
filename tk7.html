@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>TK7</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>TK7 - Tạo chuỗi ngẫu nhiên</h1>
+
+<button onclick="tao()">Tạo mật khẩu</button>
+
+<div id="kq" class="result"></div>
+
+<button onclick="home()">Quay về trang chủ</button>
+
+</div>
+
+<script src="script.js"></script>
+
+<script>
+
+function tao(){
+
+const chars="abcdefghijklmnopqrstuvwxyz0123456789";
+
+let s="";
+
+for(let i=0;i<8;i++){
+
+s+=chars[Math.floor(Math.random()*chars.length)];
+
+}
+
+document.getElementById("kq").innerHTML="Mật khẩu: <b>"+s+"</b>";
+
+}
+
+</script>
+
+</body>
+</html>

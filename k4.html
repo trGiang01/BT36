@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>K4 - Phân trang</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>K4 - Phân trang</h1>
+
+<ul id="list"></ul>
+
+<div id="pages"></div>
+
+<button onclick="home()">Quay về trang chủ</button>
+
+</div>
+
+<script src="script.js"></script>
+
+<script>
+
+const data=[];
+
+for(let i=1;i<=50;i++){
+data.push("Mục "+i);
+}
+
+const perPage=10;
+
+function show(page){
+
+let start=(page-1)*perPage;
+
+let end=start+perPage;
+
+let html="";
+
+for(let i=start;i<end && i<data.length;i++){
+
+html+="<li>"+data[i]+"</li>";
+
+}
+
+document.getElementById("list").innerHTML=html;
+
+}
+
+let btn="";
+
+for(let i=1;i<=5;i++){
+
+btn+="<button onclick='show("+i+")'>"+i+"</button> ";
+
+}
+
+document.getElementById("pages").innerHTML=btn;
+
+show(1);
+
+</script>
+
+</body>
+</html>

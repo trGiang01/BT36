@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>TK5 - Accordion</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+.accordion{
+margin-top:20px;
+}
+
+.header{
+background:#0d6efd;
+color:white;
+padding:15px;
+cursor:pointer;
+border-radius:5px;
+}
+
+.content{
+background:#eee;
+max-height:0;
+overflow:hidden;
+transition:max-height .4s ease;
+padding:0 15px;
+}
+
+.content.active{
+max-height:200px;
+padding:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>TK5 - Accordion đơn giản</h1>
+
+<div class="accordion">
+
+<div class="header">
+Nhấn để mở nội dung
+</div>
+
+<div class="content">
+
+<p>
+Đây là nội dung Accordion.
+Khi nhấn tiêu đề, phần này sẽ mở hoặc đóng.
+</p>
+
+</div>
+
+</div>
+
+<button onclick="home()">Quay về trang chủ</button>
+
+</div>
+
+<script src="script.js"></script>
+
+<script>
+
+const h=document.querySelector(".header");
+
+const c=document.querySelector(".content");
+
+h.onclick=function(){
+
+c.classList.toggle("active");
+
+}
+
+</script>
+
+</body>
+</html>
